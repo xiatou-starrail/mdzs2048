@@ -2,15 +2,18 @@
   "item": {
     "id": "cn.xiatou.mdzs2048",
     "restype": "quick_app",
-    "name": "魔道祖师2048",
-    "description": "「魔道祖师」主题的 2048 快应用。浅色是魏无羡（暖米、朱红、镁金），深色是蓝忘机（深墨蓝、冰蓝），一点即可切换。4×4 棋盘滑动合并，分数、最高分、重置、撤销、进度自动保存俱全；关于页可切换亮暗主题、实验动画与计分模式。支持小米手环 9 / 9Pro / 10 / 10Pro / 11 全系。",
+    "name": "名称 魔道祖师2048",
+    "description": "「魔道祖师」主题的 2048。浅色是魏无羡（暖米、朱红、鎏金），深色是蓝忘机（深墨蓝、冰蓝），一点就能切换。4×4 棋盘滑动合并，分数、最高分、重置、撤销、进度自动保存都齐全，关于页还能切换亮暗、实验动画和计分模式。支持小米手环 9 / 9Pro / 10 / 10Pro / 11 全系。v2.2.2\n1、关于页底部版本号文字已移除\n2、渲染优化：只重绘变化的格子，单步卡顿明显减少\n3、方块位移改为数学计算，不再跨进程查询位置\n4、触控阈值降至 12px，滑动更跟手\n5、图标调整为与 2048 等大的圆形\n6、存档改为 600ms 防抖，退出前兜底写盘",
     "preview": [
-      "media/01_light.png",
-      "media/02_dark.png",
-      "media/03_about.png"
+      "media/1000008024.png",
+      "media/1000008062.png",
+      "media/1000008063.png",
+      "media/1000008068.png",
+      "media/1000008069.png",
+      "media/1000008004.png"
     ],
-    "icon": "media/icon.webp",
-    "cover": "media/cover.png",
+    "icon": "media/1000008016.webp",
+    "cover": "media/1000008019.webp",
     "author": [
       {
         "name": "cn3676",
@@ -18,95 +21,48 @@
       }
     ]
   },
-  "links": [],
+  "links": [
+    {
+      "title": "github开源",
+      "url": "https://github.com/xiatou-starrail/mdzs2048",
+      "icon": "github-logo"
+    }
+  ],
   "downloads": {
-    "xmb9": {
-      "version": "2.2.2",
-      "file_name": "downloads/魔道祖师2048_手环9_v2.2.2.rpk",
-      "versionCode": 42,
-      "updatelogs": [
-        {
-          "version": "2.2.2",
-          "content": "v2.2.2\n1、关于页底部版本号文字已移除\n2、渲染优化：只重绘变化的格子，单步卡顿明显减少\n3、方块位移改为数学计算，不再跨进程查询位置\n4、触控阈值降至 12px，滑动更跟手\n5、图标调整为与 2048 等大的圆形\n6、存档改为 600ms 防抖，退出前兜底写盘"
-        }
-      ]
-    },
-    "xmb9nfc": {
-      "version": "2.2.2",
-      "file_name": "downloads/魔道祖师2048_手环9NFC_v2.2.2.rpk",
-      "versionCode": 42,
-      "updatelogs": [
-        {
-          "version": "2.2.2",
-          "content": "v2.2.2\n1、关于页底部版本号文字已移除\n2、渲染优化：只重绘变化的格子，单步卡顿明显减少\n3、方块位移改为数学计算，不再跨进程查询位置\n4、触控阈值降至 12px，滑动更跟手\n5、图标调整为与 2048 等大的圆形\n6、存档改为 600ms 防抖，退出前兜底写盘"
-        }
-      ]
-    },
-    "xmb9p": {
-      "version": "2.2.2",
-      "file_name": "downloads/魔道祖师2048_手环9Pro_v2.2.2.rpk",
-      "versionCode": 42,
-      "updatelogs": [
-        {
-          "version": "2.2.2",
-          "content": "v2.2.2\n1、关于页底部版本号文字已移除\n2、渲染优化：只重绘变化的格子，单步卡顿明显减少\n3、方块位移改为数学计算，不再跨进程查询位置\n4、触控阈值降至 12px，滑动更跟手\n5、图标调整为与 2048 等大的圆形\n6、存档改为 600ms 防抖，退出前兜底写盘"
-        }
-      ]
-    },
     "xmb10": {
       "version": "2.2.2",
       "file_name": "downloads/魔道祖师2048_手环10_v2.2.2.rpk",
-      "versionCode": 42,
-      "updatelogs": [
-        {
-          "version": "2.2.2",
-          "content": "v2.2.2\n1、关于页底部版本号文字已移除\n2、渲染优化：只重绘变化的格子，单步卡顿明显减少\n3、方块位移改为数学计算，不再跨进程查询位置\n4、触控阈值降至 12px，滑动更跟手\n5、图标调整为与 2048 等大的圆形\n6、存档改为 600ms 防抖，退出前兜底写盘"
-        }
-      ]
+      "versionCode": 42
     },
     "xmb10nfc": {
       "version": "2.2.2",
-      "file_name": "downloads/魔道祖师2048_手环10NFC_v2.2.2.rpk",
-      "versionCode": 42,
-      "updatelogs": [
-        {
-          "version": "2.2.2",
-          "content": "v2.2.2\n1、关于页底部版本号文字已移除\n2、渲染优化：只重绘变化的格子，单步卡顿明显减少\n3、方块位移改为数学计算，不再跨进程查询位置\n4、触控阈值降至 12px，滑动更跟手\n5、图标调整为与 2048 等大的圆形\n6、存档改为 600ms 防抖，退出前兜底写盘"
-        }
-      ]
+      "file_name": "downloads/魔道祖师2048_手环10_v2.2.2.rpk",
+      "versionCode": 42
     },
     "xmb10p": {
       "version": "2.2.2",
       "file_name": "downloads/魔道祖师2048_手环10Pro_v2.2.2.rpk",
-      "versionCode": 42,
-      "updatelogs": [
-        {
-          "version": "2.2.2",
-          "content": "v2.2.2\n1、关于页底部版本号文字已移除\n2、渲染优化：只重绘变化的格子，单步卡顿明显减少\n3、方块位移改为数学计算，不再跨进程查询位置\n4、触控阈值降至 12px，滑动更跟手\n5、图标调整为与 2048 等大的圆形\n6、存档改为 600ms 防抖，退出前兜底写盘"
-        }
-      ]
+      "versionCode": 42
     },
     "xmb11": {
       "version": "2.2.2",
-      "file_name": "downloads/魔道祖师2048_手环11_v2.2.2.rpk",
-      "versionCode": 42,
-      "updatelogs": [
-        {
-          "version": "2.2.2",
-          "content": "v2.2.2\n1、关于页底部版本号文字已移除\n2、渲染优化：只重绘变化的格子，单步卡顿明显减少\n3、方块位移改为数学计算，不再跨进程查询位置\n4、触控阈值降至 12px，滑动更跟手\n5、图标调整为与 2048 等大的圆形\n6、存档改为 600ms 防抖，退出前兜底写盘"
-        }
-      ]
+      "file_name": "downloads/魔道祖师2048_手环10_v2.2.2.rpk",
+      "versionCode": 42
     },
     "xmb11nfc": {
       "version": "2.2.2",
-      "file_name": "downloads/魔道祖师2048_手环11NFC_v2.2.2.rpk",
-      "versionCode": 42,
-      "updatelogs": [
-        {
-          "version": "2.2.2",
-          "content": "v2.2.2\n1、关于页底部版本号文字已移除\n2、渲染优化：只重绘变化的格子，单步卡顿明显减少\n3、方块位移改为数学计算，不再跨进程查询位置\n4、触控阈值降至 12px，滑动更跟手\n5、图标调整为与 2048 等大的圆形\n6、存档改为 600ms 防抖，退出前兜底写盘"
-        }
-      ]
+      "file_name": "downloads/魔道祖师2048_手环10_v2.2.2.rpk",
+      "versionCode": 42
+    },
+    "xmb9": {
+      "version": "2.2.2",
+      "file_name": "downloads/魔道祖师2048_手环10_v2.2.2.rpk",
+      "versionCode": 42
+    },
+    "xmb9p": {
+      "version": "2.2.2",
+      "file_name": "downloads/魔道祖师2048_手环10Pro_v2.2.2.rpk",
+      "versionCode": 42
     }
   },
   "ext": {}
